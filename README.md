@@ -69,7 +69,7 @@
 ### `⟢ OPEN CHANNEL // transmit`
 
 <a href="mailto:siddharth.sancheti@searce.com"><img src="https://img.shields.io/badge/📡_email-siddharth.sancheti%40searce.com-050A0F?style=for-the-badge&logo=gmail&logoColor=00F0FF" alt="email" /></a>
-<a href="https://www.linkedin.com/in/siddharthsancheti/"><img src="https://img.shields.io/badge/🔗_linkedin-connect-050A0F?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/siddharth-sancheti-ai/"><img src="https://img.shields.io/badge/🔗_linkedin-connect-050A0F?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=siddharth-searce&color=00f0ff&style=for-the-badge&label=incoming+signals" alt="visitor count" />
 
